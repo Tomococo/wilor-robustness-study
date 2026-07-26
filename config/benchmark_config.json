@@ -1,0 +1,78 @@
+{
+  "benchmark": "WiLoR-RB40",
+  "version": "1.1",
+  "seed": 2026,
+  "clean_sample": {
+    "classes": [
+      "fist",
+      "four",
+      "grabbing",
+      "no_gesture",
+      "palm",
+      "peace",
+      "point",
+      "two_up"
+    ],
+    "positions": [
+      2,
+      19,
+      43,
+      71,
+      103
+    ]
+  },
+  "low_light": {
+    "L1": {
+      "brightness": 0.7,
+      "gamma": 1.1,
+      "noise_sigma": 2.0
+    },
+    "L2": {
+      "brightness": 0.5,
+      "gamma": 1.3,
+      "noise_sigma": 4.0
+    },
+    "L3": {
+      "brightness": 0.4,
+      "gamma": 1.35,
+      "noise_sigma": 5.0
+    },
+    "L4": {
+      "brightness": 0.3,
+      "gamma": 1.45,
+      "noise_sigma": 7.0
+    }
+  },
+  "motion_blur": {
+    "B1": {
+      "kernel": 5,
+      "angle": 0
+    },
+    "B2": {
+      "kernel": 9,
+      "angle": 0
+    },
+    "B3": {
+      "kernel": 15,
+      "angle": 0
+    },
+    "B4": {
+      "kernel": 25,
+      "angle": 0
+    }
+  },
+  "occlusion_supplemental": {
+    "O1": {
+      "area_ratio": 0.08
+    },
+    "O2": {
+      "area_ratio": 0.16
+    },
+    "O3": {
+      "area_ratio": 0.24
+    }
+  },
+  "jpeg_quality": 85,
+  "max_dimension": 768,
+  "revision_note": "L3/L4 revised to retain visible hand structure while preserving ordered low-light difficulty."
+}

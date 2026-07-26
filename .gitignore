@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environments and secrets
+.env
+.venv/
+venv/
+conda-env/
+
+# Model weights and licensed assets
+pretrained_models/
+mano_data/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+
+# Generated datasets and 3D outputs
+images/
+images_improved/
+data/
+*.obj
+*.zip
+*.tar.gz
+
+# Raw experimental outputs
+results/raw/
+results/smoke_test/
+smoke_test/
+
+# LaTeX temporary files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
+
